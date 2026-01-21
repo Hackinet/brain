@@ -1,0 +1,8 @@
+{
+  "name": "brain",
+  "description": "Graph nodes and relations CLI for knowledge management",
+  "version": "0.1.0",
+  "author": {
+    "name": "Hackinet"
+  }
+}
