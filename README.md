@@ -16,6 +16,17 @@ cd brain
 make install
 ```
 
+## Claude Code Plugin
+
+To use brain as a Claude Code plugin with `/brain:*` commands:
+
+```
+/plugin marketplace add Hackinet/brain
+/plugin install brain@brain --scope user
+```
+
+Then use `/brain:list`, `/brain:create`, `/brain:show`, etc.
+
 ## Usage
 
 ```bash

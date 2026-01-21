@@ -1,0 +1,22 @@
+{
+  "name": "brain",
+  "owner": {
+    "name": "Hackinet"
+  },
+  "metadata": {
+    "description": "Graph nodes and relations CLI for knowledge management"
+  },
+  "plugins": [
+    {
+      "name": "brain",
+      "source": ".",
+      "description": "Graph nodes and relations for knowledge management",
+      "version": "0.1.0",
+      "author": {
+        "name": "Hackinet"
+      },
+      "license": "MIT",
+      "keywords": ["graph", "nodes", "relations", "knowledge"]
+    }
+  ]
+}
