@@ -1,5 +1,4 @@
 ---
-name: create
 description: Create a new brain node or relation
 ---
 

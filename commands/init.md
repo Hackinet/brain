@@ -1,5 +1,4 @@
 ---
-name: init
 description: Initialize brain in the current project
 ---
 

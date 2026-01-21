@@ -1,5 +1,4 @@
 ---
-name: delete
 description: Delete a brain node or relation
 ---
 

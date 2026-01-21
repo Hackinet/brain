@@ -1,5 +1,4 @@
 ---
-name: edit
 description: Edit a brain node or relation text
 ---
 

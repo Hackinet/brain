@@ -1,5 +1,4 @@
 ---
-name: show
 description: Show details of a brain node or relation
 ---
 

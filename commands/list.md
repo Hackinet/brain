@@ -1,5 +1,4 @@
 ---
-name: list
 description: List all brain nodes and relations
 ---
 
