@@ -1,0 +1,10 @@
+# Binary
+brain
+brain-*
+
+# Data directory (per-project, not in repo)
+.brain/
+
+# Python (if keeping brain.py)
+__pycache__/
+*.pyc
