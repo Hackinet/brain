@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "brain",
-      "source": ".",
+      "source": "./",
       "description": "Graph nodes and relations for knowledge management",
       "version": "0.1.0",
       "author": {
